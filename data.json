@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.12.17.5",
+  "version": "2026.12.17.6",
   "updatedAt": "2026-12-17",
   "recipes": [
     {
@@ -26792,6 +26792,68 @@
       "lv": 30,
       "elem": {},
       "gfx": 699
+    },
+    "封印的強化抗魔斗篷": {
+      "k": "a",
+      "type": "cloak",
+      "mat": "cloth",
+      "hit": 0,
+      "dmgMod": 0,
+      "ac": -1,
+      "bowHit": 0,
+      "bowDmg": 0,
+      "dr": 0,
+      "safe": 0,
+      "w": 15,
+      "lv": 0,
+      "haste": 0,
+      "cls": [
+        "王族",
+        "騎士",
+        "法師",
+        "妖精",
+        "黑暗妖精",
+        "龍騎士",
+        "幻術士"
+      ],
+      "add": {
+        "魔防": 3
+      },
+      "elem": {},
+      "dataSource": "客戶端 table/game.json（素質未實測）",
+      "openState": "依商店／製作來源個別確認"
+    },
+    "強化抗魔斗篷": {
+      "k": "a",
+      "type": "cloak",
+      "mat": "cloth",
+      "hit": 0,
+      "dmgMod": 0,
+      "ac": -2,
+      "bowHit": 0,
+      "bowDmg": 0,
+      "dr": 0,
+      "safe": 4,
+      "w": 15,
+      "lv": 0,
+      "haste": 0,
+      "cls": [
+        "王族",
+        "騎士",
+        "法師",
+        "妖精",
+        "黑暗妖精",
+        "龍騎士",
+        "幻術士"
+      ],
+      "add": {
+        "魔防": 20,
+        "HP": 50,
+        "MP": 30
+      },
+      "elem": {},
+      "dataSource": "客戶端 table/game.json（素質未實測）",
+      "openState": "依商店／製作來源個別確認"
     }
   },
   "shops": [
@@ -26844,7 +26906,12 @@
           "name": "精靈水晶(召喚強力屬性精靈)",
           "price": 54800
         }
-      ]
+      ],
+      "region": "說話之島",
+      "npcId": 70060,
+      "mapId": 0,
+      "x": 32586,
+      "y": 32958
     },
     {
       "npc": "裝備商人",
@@ -26961,7 +27028,11 @@
         },
         {
           "name": "皮甲",
-          "price": 27830
+          "price": 27830,
+          "priceConflict": {
+            "collectedPrice": 28830,
+            "note": "舊資料價格與本次採集不一致，待實機複核"
+          }
         },
         {
           "name": "金屬盔甲",
@@ -27031,7 +27102,12 @@
           "name": "水晶魔杖",
           "price": 1000000
         }
-      ]
+      ],
+      "region": "說話之島",
+      "npcId": 99101,
+      "mapId": 0,
+      "x": 32588,
+      "y": 32932
     },
     {
       "npc": "實用商人",
@@ -27090,7 +27166,12 @@
           "name": "火之武器強化卷軸",
           "price": 600000
         }
-      ]
+      ],
+      "region": "說話之島",
+      "npcId": 99136,
+      "mapId": 0,
+      "x": 32588,
+      "y": 32929
     },
     {
       "npc": "潘朵拉",
@@ -27193,7 +27274,12 @@
           "name": "戰鬥強化卷軸",
           "price": 50000
         }
-      ]
+      ],
+      "region": "說話之島",
+      "npcId": 70014,
+      "mapId": 0,
+      "x": 32578,
+      "y": 32930
     },
     {
       "npc": "強化裝備商人",
@@ -27216,7 +27302,13 @@
           "name": "封印的強化抗魔斗篷",
           "price": 100000
         }
-      ]
+      ],
+      "npcId": 99140,
+      "mapId": 4,
+      "x": 33435,
+      "y": 32795,
+      "region": "奇岩區",
+      "regionEvidence": "依奇岩商人座標"
     },
     {
       "npc": "潘朵拉",
@@ -27318,6 +27410,114 @@
         {
           "name": "戰鬥強化卷軸",
           "price": 50000
+        }
+      ],
+      "npcId": 70014,
+      "mapId": 4,
+      "x": 33455,
+      "y": 32820,
+      "region": "奇岩區",
+      "regionEvidence": "依大陸座標暫列奇岩區"
+    },
+    {
+      "npc": "愛弗特",
+      "npcId": 70038,
+      "map": "說話之島",
+      "mapId": 0,
+      "x": 32584,
+      "y": 32958,
+      "region": "說話之島",
+      "evidence": "observed",
+      "source": "NatishaCollector_full_2026-12-16(4).zip/shopReport",
+      "observedAt": 0,
+      "items": [
+        {
+          "name": "紅色布料",
+          "price": 200
+        },
+        {
+          "name": "藍色布料",
+          "price": 200
+        },
+        {
+          "name": "白色布料",
+          "price": 200
+        }
+      ]
+    },
+    {
+      "npc": "外觀商人",
+      "npcId": 99134,
+      "map": "說話之島",
+      "mapId": 0,
+      "x": 32562,
+      "y": 32949,
+      "region": "說話之島",
+      "evidence": "observed",
+      "source": "NatishaCollector_full_2026-12-16(4).zip/shopReport",
+      "observedAt": 0,
+      "items": [
+        {
+          "name": "外觀解鎖卡:墮天使",
+          "price": 5000000
+        },
+        {
+          "name": "外觀解鎖卡:莉莉絲",
+          "price": 5000000
+        },
+        {
+          "name": "外觀解鎖卡:唐裝",
+          "price": 5000000
+        },
+        {
+          "name": "外觀解鎖卡:旗袍",
+          "price": 5000000
+        },
+        {
+          "name": "外觀解鎖卡:紫影英雄",
+          "price": 10000000
+        },
+        {
+          "name": "外觀解鎖卡:黑羽魔導師",
+          "price": 10000000
+        },
+        {
+          "name": "外觀解鎖卡:黑翼榮譽騎士",
+          "price": 10000000
+        },
+        {
+          "name": "外觀解鎖卡:聖誕雪戰少女",
+          "price": 10000000
+        },
+        {
+          "name": "外觀解鎖卡:星光妖精",
+          "price": 10000000
+        }
+      ]
+    },
+    {
+      "npc": "王族魔法書商人",
+      "npcId": 99135,
+      "map": "說話之島",
+      "mapId": 0,
+      "x": 32588,
+      "y": 32958,
+      "region": "說話之島",
+      "evidence": "observed",
+      "source": "NatishaCollector_full_2026-12-16(4).zip/shopReport",
+      "observedAt": 0,
+      "items": [
+        {
+          "name": "魔法書(衝擊士氣)",
+          "price": 32500
+        },
+        {
+          "name": "魔法書(勇猛意志)",
+          "price": 100000
+        },
+        {
+          "name": "魔法書(王者加護)",
+          "price": 500000
         }
       ]
     }
@@ -74885,5 +75085,42 @@
         ]
       }
     ]
+  },
+  "itemDescriptions": {
+    "回憶蠟燭": {
+      "description": "重新分配能力值:初始能力、萬能藥點數、50 級以後的升級加點都可以重新分配(每項最高 35)。確定後消耗 1 個。",
+      "source": "client/ITEM_DESC",
+      "evidence": "unverified"
+    },
+    "地監記憶書": {
+      "description": "刻印道具:不能交易、給予或賣出。永久使用、不會消耗:點開選地監樓層直接傳送,每次先扣 1 張地監免費傳送券,沒有就扣 10 萬金幣。",
+      "source": "client/ITEM_DESC",
+      "evidence": "unverified"
+    },
+    "改名卡": {
+      "description": "刻印道具:不能交易、給予或賣出。使用後輸入新名稱(最多 12 字)改名,改名後會登出;3 天內不能再改,舊名稱保留 24 小時。",
+      "source": "client/ITEM_DESC",
+      "evidence": "unverified"
+    },
+    "獵場通行證": {
+      "description": "刻印道具:不能交易、給予或賣出。說話之島的獵場總管傳送到個人獵場要有通行證;限時通行證取得後開始計時,到期自動消失。",
+      "source": "client/ITEM_DESC",
+      "evidence": "unverified"
+    },
+    "贖罪卷軸": {
+      "description": "使用後 PK 次數 −1、正義值 +500(最高 32767),每次消耗 1 張;PK 次數為 0 時不會消耗。不能交易。",
+      "source": "client/ITEM_DESC",
+      "evidence": "unverified"
+    },
+    "贖罪聖書": {
+      "description": "使用後正義值 +3000(最高 32767),每次消耗 1 本;正義值已滿時不會消耗。不能交易。",
+      "source": "client/ITEM_DESC",
+      "evidence": "unverified"
+    },
+    "高寵契約證": {
+      "description": "刻印道具:不能交易、給予或賣出。取得後開始計時 7 天,到期自動消失。和同帳號的法師組隊、站在一起使用 → 綁定成高寵,會跟著你補血、上輔助魔法。",
+      "source": "client/ITEM_DESC",
+      "evidence": "unverified"
+    }
   }
 }
