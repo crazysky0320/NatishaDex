@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.12.17.4",
+  "version": "2026.12.17.5",
   "updatedAt": "2026-12-17",
   "recipes": [
     {
@@ -6305,6 +6305,116 @@
       "mapName": "奇岩",
       "regionKey": "r4-9",
       "regionArea": "奇岩區"
+    },
+    {
+      "npc": "精靈女皇",
+      "npcId": 70852,
+      "mapId": 17,
+      "mapName": "娜魯帕洞穴",
+      "npcX": 32745,
+      "npcY": 32788,
+      "kind": "製作",
+      "product": {
+        "name": "純粹的米索莉塊",
+        "itemId": null,
+        "quantity": 20,
+        "gfx": 318
+      },
+      "materials": [
+        {
+          "name": "粗糙的米索莉塊",
+          "itemId": null,
+          "quantity": 1,
+          "gfx": 320,
+          "baseName": null,
+          "enchant": null,
+          "unsealedOnly": null,
+          "sealedAllowed": null,
+          "shared": false
+        }
+      ],
+      "gold": null,
+      "successRate": null,
+      "description": null,
+      "openEvidence": "observed",
+      "source": "NatishaCollector_full_2026-12-16(4).zip/records.json"
+    },
+    {
+      "npc": "精靈女皇",
+      "npcId": 70852,
+      "mapId": 17,
+      "mapName": "娜魯帕洞穴",
+      "npcX": 32745,
+      "npcY": 32788,
+      "kind": "製作",
+      "product": {
+        "name": "奧里哈魯根",
+        "itemId": null,
+        "quantity": 1,
+        "gfx": 319
+      },
+      "materials": [
+        {
+          "name": "純粹的米索莉塊",
+          "itemId": null,
+          "quantity": 10,
+          "gfx": 318,
+          "baseName": null,
+          "enchant": null,
+          "unsealedOnly": null,
+          "sealedAllowed": null,
+          "shared": false
+        }
+      ],
+      "gold": null,
+      "successRate": null,
+      "description": null,
+      "openEvidence": "observed",
+      "source": "NatishaCollector_full_2026-12-16(4).zip/records.json"
+    },
+    {
+      "npc": "精靈女皇",
+      "npcId": 70852,
+      "mapId": 17,
+      "mapName": "娜魯帕洞穴",
+      "npcX": 32745,
+      "npcY": 32788,
+      "kind": "製作",
+      "product": {
+        "name": "精靈羽翼",
+        "itemId": null,
+        "quantity": 1,
+        "gfx": 313
+      },
+      "materials": [
+        {
+          "name": "米索莉線",
+          "itemId": null,
+          "quantity": 5,
+          "gfx": 307,
+          "baseName": null,
+          "enchant": null,
+          "unsealedOnly": null,
+          "sealedAllowed": null,
+          "shared": false
+        },
+        {
+          "name": "精靈粉末",
+          "itemId": null,
+          "quantity": 40,
+          "gfx": 312,
+          "baseName": null,
+          "enchant": null,
+          "unsealedOnly": null,
+          "sealedAllowed": null,
+          "shared": false
+        }
+      ],
+      "gold": null,
+      "successRate": null,
+      "description": null,
+      "openEvidence": "observed",
+      "source": "NatishaCollector_full_2026-12-16(4).zip/records.json"
     }
   ],
   "gear": {
