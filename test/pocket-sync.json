@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "dataVersion": "2026.12.17.6",
+  "sources": [
+    "https://raw.githubusercontent.com/crazysky0320/NatishaDex/main/test/data.json",
+    "https://crazysky0320.github.io/NatishaDex/test/data.json"
+  ],
+  "siteURL": "https://natisha-dex-tw-57.fizzykayak65.chatgpt.site/"
+}
